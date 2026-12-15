@@ -21,6 +21,8 @@ that shows what a finding looks like once it becomes an author task.
 | A baseline comparison is still open. | Keep the finding visible so it can be checked in the next round. |
 | The ablation mixes caching with profile quality. | Design a comparison that can distinguish the two effects. |
 
+[Replay the fixture and inspect the acceptance evidence](ACCEPTANCE.md).
+
 ## Start with the kind of paper you have
 
 With the plugin installed in Claude Code, use [`panel:setup`](.claude/skills/setup/SKILL.md)
